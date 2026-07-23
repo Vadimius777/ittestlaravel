@@ -11,9 +11,10 @@
 <body>
 <header>
     <nav class="navigate">
-        <a href="/">Домашняя</a>
+        <a href="{{route('home')}}">Домашняя</a>
         <a href="/about">О нас</a>
         <a href="/contact">Контакты</a>
+        <a href="/posts">Посты</a>
     </nav>
 </header>
 @yield('content')
